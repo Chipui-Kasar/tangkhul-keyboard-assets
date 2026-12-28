@@ -1,12 +1,9 @@
 {
   "apkUrl": "https://github.com/Chipui-Kasar/tangkhul-keyboard-assets/raw/refs/heads/main/tangkhul-keyboard.apk",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "updatedAt": "2026-12-28",
   "notes": [
-    "Emoji for words: type \"cycle\" to get 🚲",
-    "All emoji, with skin tones",
-    "Suggestions in more apps, and names from your contacts",
-    "Tells you when there is a new version"
+    "No new features: this version is for trying out update notices"
   ],
   "apks": {
     "arm64-v8a": "https://github.com/Chipui-Kasar/tangkhul-keyboard-assets/raw/refs/heads/main/tangkhul-keyboard.apk",
