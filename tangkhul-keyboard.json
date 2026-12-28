@@ -1,9 +1,9 @@
 {
   "apkUrl": "https://github.com/Chipui-Kasar/tangkhul-keyboard-assets/raw/refs/heads/main/tangkhul-keyboard.apk",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "updatedAt": "2026-12-28",
   "notes": [
-    "No new features: this version is for trying out update notices"
+    "See new versions right on the keyboard, without opening the app"
   ],
   "apks": {
     "arm64-v8a": "https://github.com/Chipui-Kasar/tangkhul-keyboard-assets/raw/refs/heads/main/tangkhul-keyboard.apk",
